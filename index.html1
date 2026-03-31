@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+
+    <title>My little poney</title>
+</head>
+<body>
+
+    <header>
+        <style>
+header{
+background-color: rgb(255, 253, 255);
+height: 100;
+width: 100;
+padding: auto;
+color: rgb(109, 54, 180);
+justify-content: center;
+
+}
+
+h1 {
+        text-align: center;
+        
+}
+        h2, h3, h4, h5, h6 {
+font-size: 36px;
+        }
+
+
+        body{
+background-color: rgb(180, 148, 240)
+
+}
+
+footer{
+background-color: rgb(255, 255, 255);
+color: black;
+font-size: 26px;
+        }
+
+        </style>
+        <h1><img width="100" height="150" src="imagens/artpoin-my-little-pony3.png"></h1>
+        <h1>my little pony archive</h1>
+    </header>
+       <h2>história</h2>
+    <img height="200" width="200" src="https://img.elo7.com.br/product/zoom/1B21836/painel-my-little-pony-2-5x1-5m-painel-para-meninas.jpg?_gl=1*1cb52gj*_gcl_au*MTM3NDc3NTk0NS4xNzcyNjMwNzQ4*_ga*NTQ2MzI3OTUzLjE3NzI2MzA3NDk.*_ga_22YVRK2WCW*czE3NzI2MzA3NDkkbzEkZzAkdDE3NzI2MzA3NDkkajYwJGwwJGgxMTI3NzU0ODQ0">
+    <p>A série tem como personagem principal uma pônei unicórnio chamada Twilight Sparkle, <br> uma estudante da Princesa Celestia, a governadora da terra mágica de Equestria.<br> A princesa dá à Twilight a tarefa de aprender sobre amizade e envia ela e seu assistente,<br> um jovem dragão chamado Spike, para Ponyville. Lá, eles encontram alguns pôneis interessantes.
+      
+        <h3>Cutie mark</h3>
+      <img height="200" width="200" src="file:///home/aluno/%C3%81rea%20de%20Trabalho/Nicoly%202C/mlp/imagens/marcas.jpeg">
+      <p>Do inglẽs, cutie marks são símbolos únicos em forma de figuras localizados <br> na ancas dos pôneis e zebras, onde normalmente se marca o gado. <br> As cutie marks geralmente estão relacionadas à personalidade, <br> profissão ou talento de seus donos.</p>
+      
+      <h4>Elementos da harmonia</h4>
+     <img height="200" width="200" src="https://static.wikia.nocookie.net/liberproeliis/images/3/3e/Elements_of_harmony_vector_by_spiritofthwwolf-d49upcw.png/revision/latest?cb=20191220165925&path-prefix=pt-br">
+      <p>Os Elementos da Harmonia são seis artefatos sobrenaturais que <br> produzem magia poderosa quando ativados. Cinco dos Elementos <br> incorporam qualidades diretamente relacionadas à amizade, <br> honestidade, bondade, riso, generosidade e lealdade</p>
+    
+      <h5>Gerações</h5>
+      <p>G1 (1983-1995): Início com brinquedos, especiais de TV e o desenho "Meu Querido Pônei" (1986).
+G2 (1997-1999): Focada em brinquedos, sem série de TV nos EUA, conhecida como "My Little Pony Tales" em alguns mercados.
+G3 (2003-2009): Série de filmes e curtas direto para vídeo.
+G4 (2010-2019): My Little Pony: A Amizade é Mágica (desenvolvido por Lauren Faust). Gerou o spin-off Equestria Girls (2013), com versões humanizadas.
+G5 (2021-Presente): Iniciada com My Little Pony: A New Generation (2021) na Netflix, focada em animação CGI com novos personagen</p>
+    
+    <h6>Equestria Girls</h6>
+    <p>Equestria girls é uma franquia que conta com as poneis em forma humana. <br> O primeiro filme segue Twilight em uma aventura na escola de equestria em busca <br> de uma coroa perdida. La ela encontra suas amigas e as ajuda a se entenderem, <br> enquanto enfrentam Sunset Shimmer, que mais tarde, se torna parte do grupo. </p>
+    <img height="200" width="250" src="https://assets.mubicdn.net/images/film/114876/image-w1280.jpg?1745491984">
+
+
+    
+    <a href="página2.html"><button>próxima página</button></a>
+
+<footer>site feito por Nicoly</footer>
+</body>
+</html>

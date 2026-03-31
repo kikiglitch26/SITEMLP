@@ -1,0 +1,69 @@
+ * body{
+      font-family: 'Franklin Gothic Medium';
+      background-color: #ffec97;
+      margin: 0;
+      padding: 0;
+      font-size: large;
+     color: #000;
+    }
+
+    .container{
+      width: 90%;
+      max-width: 400px;
+      background-color: rgb(255, 157, 214);
+      margin: 50px auto;
+      padding: 39px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(169, 160, 255, 0.863);
+    }
+
+    h2{
+      text-align: center;
+      color: #000000;
+      font-size: 50px;
+      margin-bottom: 20px;
+    }
+    
+
+    label{
+      font-weight: bold;
+      color: #333;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    input[type="text"],
+    input[type="text"],
+    input[type="text"]{
+      width: 100%;
+      padding: 29px;
+      margin-bottom: 30px;
+      border: 1px solid #474747;
+      border-radius: 8px;
+      box-sizing: border-box;
+      font-size: 15px;
+    }
+
+    .opcoes{
+      margin-bottom: 20px;
+      color: #444;
+    }
+
+    .opcoes input{
+      margin-right: 5px;
+    }
+
+    button{
+      width: 100%;
+      background-color: #ee7bba;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover{
+      background-color: #1565c0;
+    }
